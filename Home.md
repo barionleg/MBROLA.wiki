@@ -1,4 +1,4 @@
-Welcome to the MBROLA wiki!
+[Welcome to the MBROLA wiki!](https://github.com/barionleg/MBROLA/wiki/Home/)
 
 
 # Welcome to MBROLA project
